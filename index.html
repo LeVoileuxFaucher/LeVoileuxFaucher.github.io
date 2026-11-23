@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tristan Faucher — Génie électrique, Université de Sherbrooke</title>
+<meta name="description" content="Portfolio de Tristan Faucher, étudiant en génie électrique à l'Université de Sherbrooke : systèmes embarqués, robotique, électronique de puissance et logiciel.">
+<meta property="og:title" content="Tristan Faucher — Génie électrique">
+<meta property="og:description" content="Portfolio : systèmes embarqués, robotique, électronique de puissance et logiciel.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230f172a'/><text x='50' y='68' font-size='52' font-family='monospace' fill='%2338bdf8' text-anchor='middle'>TF</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#top">
+    <span class="brand-mark">TF</span>
+    <span class="brand-text">Tristan Faucher</span>
+  </a>
+  <nav class="nav">
+    <a href="#projets" data-fr="Projets" data-en="Projects">Projets</a>
+    <a href="#competences" data-fr="Compétences" data-en="Skills">Compétences</a>
+    <a href="#parcours" data-fr="Parcours" data-en="Background">Parcours</a>
+    <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
+  </nav>
+  <button id="lang-toggle" class="lang-toggle" aria-label="Changer de langue / Switch language">
+    <span class="lang-current">FR</span><span class="lang-sep">/</span><span class="lang-other">EN</span>
+  </button>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow" data-fr="Génie électrique · Université de Sherbrooke" data-en="Electrical Engineering · Université de Sherbrooke">Génie électrique · Université de Sherbrooke</p>
+      <h1 data-fr="Systèmes embarqués, robotique et électronique." data-en="Embedded systems, robotics and electronics.">Systèmes embarqués, robotique et électronique.</h1>
+      <p class="lead"
+         data-fr="Je conçois du code qui parle au matériel : robots autonomes, firmware Arduino, régulation de convertisseurs et outils de mesure. Ce site regroupe mes projets publics, avec le code, les schémas et les résultats."
+         data-en="I build software that talks to hardware: autonomous robots, Arduino firmware, converter control loops and measurement tools. This site gathers my public projects, with code, schematics and results.">
+        Je conçois du code qui parle au matériel : robots autonomes, firmware Arduino, régulation de convertisseurs et outils de mesure. Ce site regroupe mes projets publics, avec le code, les schémas et les résultats.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://github.com/LeVoileuxFaucher" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+          <span data-fr="Voir GitHub" data-en="View GitHub">Voir GitHub</span>
+        </a>
+        <a class="btn" href="#projets" data-fr="Explorer les projets" data-en="Explore projects">Explorer les projets</a>
+      </div>
+      <ul class="hero-stats">
+        <li><strong>13</strong><span data-fr="projets publics" data-en="public projects">projets publics</span></li>
+        <li><strong>4</strong><span data-fr="projets d'équipe" data-en="team projects">projets d'équipe</span></li>
+        <li><strong>C++ · Python · C#</strong><span data-fr="langages principaux" data-en="main languages">langages principaux</span></li>
+      </ul>
+    </div>
+    <div class="hero-glow" aria-hidden="true"></div>
+  </section>
+
+  <!-- ================= PROJETS ================= -->
+  <section id="projets" class="section">
+    <div class="section-head">
+      <h2 data-fr="Projets sélectionnés" data-en="Selected projects">Projets sélectionnés</h2>
+      <p data-fr="Travaux de cours, projets d'équipe et projets personnels. Chaque dépôt contient un README bilingue, le code source et les résultats."
+         data-en="Coursework, team projects and personal builds. Every repository ships a bilingual README, the source code and results.">
+        Travaux de cours, projets d'équipe et projets personnels. Chaque dépôt contient un README bilingue, le code source et les résultats.
+      </p>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filtres de projets / Project filters">
+      <button class="chip is-active" data-filter="all" data-fr="Tout" data-en="All">Tout</button>
+      <button class="chip" data-filter="robotique" data-fr="Robotique" data-en="Robotics">Robotique</button>
+      <button class="chip" data-filter="embarque" data-fr="Embarqué" data-en="Embedded">Embarqué</button>
+      <button class="chip" data-filter="electrotechnique" data-fr="Électrotechnique" data-en="Power">Électrotechnique</button>
+      <button class="chip" data-filter="logiciel" data-fr="Logiciel" data-en="Software">Logiciel</button>
+      <button class="chip" data-filter="outils" data-fr="Outils" data-en="Tools">Outils</button>
+    </div>
+
+    <div class="grid" id="project-grid">
+
+      <article class="card" data-cat="robotique">
+        <div class="card-top">
+          <span class="tag">Robotique</span>
+          <h3>robus-labyrinthe</h3>
+        </div>
+        <p data-fr="Robot autonome qui explore un labyrinthe cellule par cellule, tient sa position par odométrie et revient à son point de départ."
+           data-en="Autonomous robot that explores a maze cell by cell, tracks its position through odometry and returns to its starting point.">
+          Robot autonome qui explore un labyrinthe cellule par cellule, tient sa position par odométrie et revient à son point de départ.
+        </p>
+        <ul class="stack"><li>C++</li><li>Arduino Mega</li><li>Encodeurs</li></ul>
+        <a class="card-link" href="https://github.com/LeVoileuxFaucher/robus-labyrinthe" target="_blank" rel="noopener">
+          <span data-fr="Voir le dépôt" data-en="View repository">Voir le dépôt</span> →
+        </a>
+      </article>
+
+      <article class="card" data-cat="robotique">
+        <div class="card-top">
+          <span class="tag">Robotique</span>
+          <h3>robus-parcours-combatant</h3>
+        </div>
+        <p data-fr="Suivi de ligne à trois capteurs infrarouges avec correction proportionnelle, virages calibrés et arrêt sur intersection."
+           data-en="Three-sensor infrared line following with proportional correction, calibrated turns and intersection stop.">
+          Suivi de ligne à trois capteurs infrarouges avec correction proportionnelle, virages calibrés et arrêt sur intersection.
+        </p>
+        <ul class="stack"><li>C++</li><li>PID</li><li>Capteurs IR</li></ul>
+        <a class="card-link" href="https://github.com/LeVoileuxFaucher/robus-parcours-combatant" target="_blank" rel="noopener">
+          <span data-fr="Voir le dépôt" data-en="View repository">Voir le dépôt</span> →
+        </a>
+      </article>
+
+      <article class="card" data-cat="robotique">
+        <div class="card-top">
+          <span class="tag">Robotique</span>
+          <h3>robus-epreuve-combatant</h3>
+        </div>
+        <p data-fr="Robot multi-épreuves : contourner un mur, traverser un trou, exécuter une danse et renverser une quille, déclenchés par la couleur lue au sol."
+           data-en="Multi-challenge robot: go around a wall, cross a hole, perform a dance and knock down a pin — each triggered by the colour read on the floor.">
+          Robot multi-épreuves : contourner un mur, traverser un trou, exécuter une danse et renverser une quille, déclenchés par la couleur lue au sol.
+        </p>
+        <ul class="stack"><li>C++</li><li>TCS34725</li><li>Équipe P18</li></ul>
+        <a class="card-link" href="https://github.com/LeVoileuxFaucher/robus-epreuve-combatant" target="_blank" rel="noopener">
+          <span data-fr="Voir le dépôt" data-en="View repository">Voir le dépôt</span> →
+        </a>
+      </article>
+
+      <article class="card" data-cat="robotique embarque">
+        <div class="card-top">
+          <span class="tag">Robotique · Embarqué</span>
+          <h3>r2d2-inventory-robot</h3>
+        </div>
+        <p data-fr="Robot R2D2 imprimé en 3D qui attribue un casier à une carte RFID, livre une clé avec un électroaimant puis la récupère."
+           data-en="3D-printed R2D2 robot that assigns a locker to an RFID card, delivers a key with an electromagnet and later fetches it back.">
+          Robot R2D2 imprimé en 3D qui attribue un casier à une carte RFID, livre une clé avec un électroaimant puis la récupère.
+        </p>
+        <ul class="stack"><li>RFID</li><li>LCD I²C</li><li>Servo</li></ul>
+        <a class="card-link" href="https://github.com/LeVoileuxFaucher/r2d2-inventory-robot" target="_blank" rel="noopener">
+          <span data-fr="Voir le dépôt" data-en="View repository">Voir le dépôt</span> →
+        </a>
+      </article>
+
+      <article class="card" data-cat="embarque">
+        <div class="card-top">
+          <span class="tag">Embarqué</span>
+          <h3>shacks-firmware</h3>
+        </div>
+        <p data-fr="Firmware d'une manette de jeu physique : boutons, joystick, encodeur, accéléromètre, HUD LCD et trame binaire à 100 Hz."
+           data-en="Firmware for a physical game controller: buttons, joystick, encoder, accelerometer, LCD HUD and a 100 Hz binary frame.">
+          Firmware d'une manette de jeu physique : boutons, joystick, encodeur, accéléromètre, HUD LCD et trame binaire à 100 Hz.
+        </p>
+        <ul class="stack"><li>Arduino</li><li>Protocole série</li><li>LCD</li></ul>
+        <a class="card-link" href="https://github.com/LeVoileuxFaucher/shacks-firmware" target="_blank" rel="noopener">
+          <span data-fr="Voir le dépôt" data-en="View repository">Voir le dépôt</span> →
+        </a>
+      </article>
+
+      <article class="card" data-cat="outils">
+        <div class="card-top">
+          <span class="tag">Outil</span>
+          <h3>shacks-flasher</h3>
+        </div>
+        <p data-fr="Utilitaire WinForms qui flashe un firmware PlatformIO sur un Arduino via avrdude, sans ouvrir de terminal."
+           data-en="WinForms utility that flashes a PlatformIO firmware onto an Arduino through avrdude, without opening a terminal.">
+          Utilitaire WinForms qui flashe un firmware PlatformIO sur un Arduino via avrdude, sans ouvrir de terminal.
+        </p>
+        <ul class="stack"><li>C#</li><li>.NET</li><li>avrdude</li></ul>
+        <a class="card-link" href="https://github.com/LeVoileuxFaucher/shacks-flasher" target="_blank" rel="noopener">
+          <span data-fr="Voir le dépôt" data-en="View repository">Voir le dépôt</span> →
+        </a>
+      </article>
+
+      <article class="card" data-cat="electrotechnique embarque">
+        <div class="card-top">
+          <span class="tag">Électronique de puissance</span>
+          <h3>sepic-pid-controller</h3>
+        </div>
+        <p data-fr="Régulation en boucle fermée d'un convertisseur SEPIC : mesure de tension, PID numérique et modulation de la commande du pont."
+           data-en="Closed-loop control of a SEPIC converter: voltage sensing, digital PID and bridge command modulation.">
+          Régulation en boucle fermée d'un convertisseur SEPIC : mesure de tension, PID numérique et modulation de la commande du pont.
+        </p>
+        <ul class="stack"><li>C++</li><li>PID</li><li>SEPIC</li></ul>
+        <a class="card-link" href="https://github.com/LeVoileuxFaucher/sepic-pid-controller" target="_blank" rel="noopener">
+          <span data-fr="Voir le dépôt" data-en="View repository">Voir le dépôt</span> →
+        </a>
+      </article>
+
+      <article class="card" data-cat="embarque">
+        <div class="card-top">
+          <span class="tag">Embarqué</span>
+          <h3>fastled-lyrics-player</h3>
+        </div>
+        <p data-fr="Lecteur de musique embarqué : mélodie sur buzzer, paroles sur LCD et animation sur anneau de 24 LED WS2812, piloté au joystick."
+           data-en="Embedded music player: buzzer melody, LCD lyrics and a 24-LED WS2812 ring animation, driven by a joystick.">
+          Lecteur de musique embarqué : mélodie sur buzzer, paroles sur LCD et animation sur anneau de 24 LED WS2812, piloté au joystick.
+        </p>
+        <ul class="stack"><li>FastLED</li><li>WS2812</li><li>Buzzer</li></ul>
+        <a class="card-link" href="https://github.com/LeVoileuxFaucher/fastled-lyrics-player" target="_blank" rel="noopener">
+          <span data-fr="Voir le dépôt" data-en="View repository">Voir le dépôt</span> →
+        </a>
+      </article>
+
+      <article class="card" data-cat="embarque">
+        <div class="card-top">
+          <span class="tag">Acquisition</span>
+          <h3>oscilloscope-serie</h3>
+        </div>
+        <p data-fr="Oscilloscope temps réel : firmware d'acquisition à 20 kHz avec buffer circulaire, client Python Matplotlib, export CSV et histogramme."
+           data-en="Real-time oscilloscope: 20 kHz acquisition firmware with a circular buffer, Matplotlib Python client, CSV export and histogram.">
+          Oscilloscope temps réel : firmware d'acquisition à 20 kHz avec buffer circulaire, client Python Matplotlib, export CSV et histogramme.
+        </p>
+        <ul class="stack"><li>Python</li><li>pyserial</li><li>ADC AVR</li></ul>
+        <a class="card-link" href="https://github.com/LeVoileuxFaucher/oscilloscope-serie" target="_blank" rel="noopener">
+          <span data-fr="Voir le dépôt" data-en="View repository">Voir le dépôt</span> →
+        </a>
+      </article>
+
+      <article class="card" data-cat="electrotechnique">
+        <div class="card-top">
+          <span class="tag">Électrotechnique</span>
+          <h3>moteur-electrotechnique</h3>
+        </div>
+        <p data-fr="Études numériques d'une ligne de transport 230 kV (modèle ABCD, compensation, court-circuit) et de convertisseurs DC-DC."
+           data-en="Numerical studies of a 230 kV transmission line (ABCD model, compensation, short-circuit) and of DC-DC converters.">
+          Études numériques d'une ligne de transport 230 kV (modèle ABCD, compensation, court-circuit) et de convertisseurs DC-DC.
+        </p>
+        <ul class="stack"><li>Python</li><li>NumPy</li><li>Matplotlib</li></ul>
+        <a class="card-link" href="https://github.com/LeVoileuxFaucher/moteur-electrotechnique" target="_blank" rel="noopener">
+          <span data-fr="Voir le dépôt" data-en="View repository">Voir le dépôt</span> →
+        </a>
+      </article>
+
+      <article class="card" data-cat="electrotechnique">
+        <div class="card-top">
+          <span class="tag">Électromagnétisme</span>
+          <h3>champs-em-four-micro-ondes</h3>
+        </div>
+        <p data-fr="Simulation 3D du mode TE₁₀₁ d'un four à micro-ondes : champs E et B, vecteur de Poynting et carte de puissance dissipée."
+           data-en="3D simulation of a microwave oven's TE₁₀₁ mode: E and B fields, Poynting vector and dissipated power map.">
+          Simulation 3D du mode TE₁₀₁ d'un four à micro-ondes : champs E et B, vecteur de Poynting et carte de puissance dissipée.
+        </p>
+        <ul class="stack"><li>NumPy</li><li>Matplotlib 3D</li><li>GEL355</li></ul>
+        <a class="card-link" href="https://github.com/LeVoileuxFaucher/champs-em-four-micro-ondes" target="_blank" rel="noopener">
+          <span data-fr="Voir le dépôt" data-en="View repository">Voir le dépôt</span> →
+        </a>
+      </article>
+
+      <article class="card" data-cat="logiciel">
+        <div class="card-top">
+          <span class="tag">Logiciel</span>
+          <h3>poo-zoo-cpp</h3>
+        </div>
+        <p data-fr="Démonstration de POO C++ : héritage, méthodes virtuelles, destructeur virtuel et conteneur dynamique avec redimensionnement."
+           data-en="C++ OOP demo: inheritance, virtual methods, virtual destructor and a dynamic container that grows on demand.">
+          Démonstration de POO C++ : héritage, méthodes virtuelles, destructeur virtuel et conteneur dynamique avec redimensionnement.
+        </p>
+        <ul class="stack"><li>C++20</li><li>CMake</li><li>Polymorphisme</li></ul>
+        <a class="card-link" href="https://github.com/LeVoileuxFaucher/poo-zoo-cpp" target="_blank" rel="noopener">
+          <span data-fr="Voir le dépôt" data-en="View repository">Voir le dépôt</span> →
+        </a>
+      </article>
+
+      <article class="card" data-cat="logiciel">
+        <div class="card-top">
+          <span class="tag">Moteur de jeu</span>
+          <h3>QtDoom</h3>
+        </div>
+        <p data-fr="Reconstruction pédagogique du moteur de Doom en C++/Qt : arbre BSP, projection des murs, sprites et manette physique sur port série."
+           data-en="Educational re-implementation of Doom's engine in C++/Qt: BSP tree, wall projection, sprites and a physical serial controller.">
+          Reconstruction pédagogique du moteur de Doom en C++/Qt : arbre BSP, projection des murs, sprites et manette physique sur port série.
+        </p>
+        <ul class="stack"><li>C++17</li><li>Qt 6</li><li>BSP</li></ul>
+        <a class="card-link" href="https://github.com/LeVoileuxFaucher/QtDoom" target="_blank" rel="noopener">
+          <span data-fr="Voir le dépôt" data-en="View repository">Voir le dépôt</span> →
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ================= COMPÉTENCES ================= -->
+  <section id="competences" class="section section-alt">
+    <div class="section-head">
+      <h2 data-fr="Compétences" data-en="Skills">Compétences</h2>
+      <p data-fr="Ce que je pratique en cours, en laboratoire et dans mes projets personnels."
+         data-en="What I practise in class, in the lab and in my personal projects.">
+        Ce que je pratique en cours, en laboratoire et dans mes projets personnels.
+      </p>
+    </div>
+
+    <div class="skills">
+      <div class="skill-col">
+        <h3 data-fr="Langages" data-en="Languages">Langages</h3>
+        <ul>
+          <li>C / C++ <span class="bar"><i style="width:88%"></i></span></li>
+          <li>Python <span class="bar"><i style="width:82%"></i></span></li>
+          <li>C# / .NET <span class="bar"><i style="width:62%"></i></span></li>
+          <li>MATLAB <span class="bar"><i style="width:55%"></i></span></li>
+        </ul>
+      </div>
+      <div class="skill-col">
+        <h3 data-fr="Systèmes embarqués" data-en="Embedded systems">Systèmes embarqués</h3>
+        <ul>
+          <li>Arduino / AVR <span class="bar"><i style="width:90%"></i></span></li>
+          <li>PlatformIO <span class="bar"><i style="width:85%"></i></span></li>
+          <li data-fr="Protocoles série, I²C, SPI" data-en="Serial, I²C, SPI protocols">Protocoles série, I²C, SPI</li>
+          <li data-fr="Capteurs, moteurs, servos" data-en="Sensors, motors, servos">Capteurs, moteurs, servos</li>
+        </ul>
+      </div>
+      <div class="skill-col">
+        <h3 data-fr="Électricité &amp; signaux" data-en="Power &amp; signals">Électricité &amp; signaux</h3>
+        <ul>
+          <li data-fr="Électronique de puissance" data-en="Power electronics">Électronique de puissance</li>
+          <li data-fr="Régulation PID" data-en="PID control">Régulation PID</li>
+          <li data-fr="Lignes de transport, per-unit" data-en="Transmission lines, per-unit">Lignes de transport, per-unit</li>
+          <li data-fr="Traitement numérique du signal" data-en="Digital signal processing">Traitement numérique du signal</li>
+        </ul>
+      </div>
+      <div class="skill-col">
+        <h3 data-fr="Outils" data-en="Tooling">Outils</h3>
+        <ul>
+          <li>Git / GitHub <span class="bar"><i style="width:85%"></i></span></li>
+          <li>CMake, Visual Studio, CLion <span class="bar"><i style="width:75%"></i></span></li>
+          <li>Qt 6 <span class="bar"><i style="width:65%"></i></span></li>
+          <li>LTspice, KiCad <span class="bar"><i style="width:60%"></i></span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PARCOURS ================= -->
+  <section id="parcours" class="section">
+    <div class="section-head">
+      <h2 data-fr="Parcours" data-en="Background">Parcours</h2>
+    </div>
+    <ol class="timeline">
+      <li>
+        <span class="when">2025 — 2026</span>
+        <div>
+          <h3 data-fr="Baccalauréat en génie électrique" data-en="B.Eng. in Electrical Engineering">Baccalauréat en génie électrique</h3>
+          <p data-fr="Université de Sherbrooke. Cours de systèmes embarqués, électronique de puissance, électrotechnique, traitement du signal et programmation orientée objet."
+             data-en="Université de Sherbrooke. Coursework in embedded systems, power electronics, electrical machines, signal processing and object-oriented programming.">
+            Université de Sherbrooke. Cours de systèmes embarqués, électronique de puissance, électrotechnique, traitement du signal et programmation orientée objet.
+          </p>
+        </div>
+      </li>
+      <li>
+        <span class="when" data-fr="Projets d'équipe" data-en="Team projects">Projets d'équipe</span>
+        <div>
+          <h3 data-fr="Robotique RobUS et jeu Shacks" data-en="RobUS robotics and the Shacks game">Robotique RobUS et jeu Shacks</h3>
+          <p data-fr="Quatre robots autonomes sur plateforme RobUS (labyrinthe, suivi de ligne, épreuves multiples, distributeur RFID), plus la manette et le firmware du jeu Shacks."
+             data-en="Four autonomous robots on the RobUS platform (maze, line following, multi-challenge, RFID dispenser), plus the controller and firmware for the Shacks game.">
+            Quatre robots autonomes sur plateforme RobUS (labyrinthe, suivi de ligne, épreuves multiples, distributeur RFID), plus la manette et le firmware du jeu Shacks.
+          </p>
+        </div>
+      </li>
+      <li>
+        <span class="when" data-fr="Projets personnels" data-en="Personal projects">Projets personnels</span>
+        <div>
+          <h3 data-fr="Outils et expérimentation" data-en="Tools and experimentation">Outils et expérimentation</h3>
+          <p data-fr="Flasheur Arduino en C#, lecteur de musique FastLED, oscilloscope série et reconstruction d'un moteur de rendu type Doom en Qt."
+             data-en="C# Arduino flasher, FastLED music player, serial oscilloscope and a Doom-style rendering engine in Qt.">
+            Flasheur Arduino en C#, lecteur de musique FastLED, oscilloscope série et reconstruction d'un moteur de rendu type Doom en Qt.
+          </p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="section contact">
+    <h2 data-fr="Discutons de matériel et de code." data-en="Let's talk hardware and code.">Discutons de matériel et de code.</h2>
+    <p data-fr="Le code de tous les projets est public. Pour une question, un stage ou une collaboration, le plus simple reste GitHub."
+       data-en="Every project's code is public. For a question, an internship or a collaboration, GitHub is the easiest way to reach me.">
+      Le code de tous les projets est public. Pour une question, un stage ou une collaboration, le plus simple reste GitHub.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="https://github.com/LeVoileuxFaucher" target="_blank" rel="noopener">github.com/LeVoileuxFaucher</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© <span id="year">2026</span> Tristan Faucher — <span data-fr="Génie électrique, Université de Sherbrooke" data-en="Electrical Engineering, Université de Sherbrooke">Génie électrique, Université de Sherbrooke</span></p>
+  <p class="footer-note" data-fr="Site statique, sans build. Hébergé sur GitHub Pages." data-en="Static site, no build step. Hosted on GitHub Pages.">Site statique, sans build. Hébergé sur GitHub Pages.</p>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
